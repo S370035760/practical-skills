@@ -17,6 +17,17 @@ LeanEdge把AI接进具体工作：先给真实输入和可核对结果，再谈�
 
 关注方向：**LeanEdge**讲AI应用及其对工作、行业与学科的影响，**leanstart**承接自有技能的具体输入、结果与边界；原LEANE-AI停止后续经营，不用同一篇稿到处重复投放。
 
+## 已上架的英文技能｜Capafy
+
+给已有平面图做空间汇报，或把一笔配送异常对到结算明细。下面两个是独立下载商品，不包含人工代做。
+
+| 要做的事 | 技能及购买入口 | 交付边界 |
+|---|---|---|
+| 已有仓库或工厂平面图，想做 3D 概念汇报 | [Floorplan to 3D Visual Brief](https://capafy.ai/agent/floorplan-to-3d-visual-brief/6839762221/open) | 下载提示词和核对清单；需要自备参考图模型，不是成品图或施工图 |
+| 门店少签、后来补发，仍没对上账 | [Produce Delivery Shortfall Audit](https://capafy.ai/agent/produce-delivery-shortfall-audit/8095365513/open) | 一条配送记录出离线 HTML 对账报告；需要支持 Python 的 Agent 客户端 |
+
+购买前请以商品页的实际价格和运行要求为准。
+
 ## 先选你要解决的问题
 
 ### 需要梳理工厂或仓库的区域与动线
