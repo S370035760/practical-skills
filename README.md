@@ -17,6 +17,11 @@ LeanEdge把AI接进具体工作：先给真实输入和可核对结果，再谈�
 
 关注方向：**LeanEdge**讲AI应用及其对工作、行业与学科的影响，**leanstart**承接自有技能的具体输入、结果与边界；原LEANE-AI停止后续经营，不用同一篇稿到处重复投放。
 
+## 国内自助购买｜SkillPay
+
+- [2D 平面图转 3D 汇报图｜¥29.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000215847859&merchantId=2088702833354762)：从已有图纸输出空间对照、参考图提示词和核对清单，不直接生成图片。
+- [水果加工报价校验官｜¥39.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000216808082&merchantId=2088702833354762)：复核做一批货的保本价和报价精度；下载 ZIP，需 Python 3.9+。
+
 ## 已上架的英文技能｜Capafy
 
 给已有平面图做空间汇报，或把一笔配送异常对到结算明细。下面两个是独立下载商品，不包含人工代做。
