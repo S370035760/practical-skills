@@ -9,6 +9,7 @@ LeanEdge把AI接进具体工作：先给真实输入和可核对结果，再谈�
 | 你眼下的任务 | 先看的作品 | 可以核对的成果 |
 |---|---|---|
 | 仓库退货与待发货混放，接班人判断不清 | [180㎡退货隔离案例](./examples/warehouse-180-return-isolation/README.md) | 固定分区输入、原始输出、三张可填写核对表、完整配音视频 |
+| 补发已经签收，月结还差一笔 | [配送短装对账示例](./examples/produce-delivery-shortfall-audit/README.md) | 同样差 ¥60 的三种结算场景，以及财务该找哪张凭证 |
 | 换型停机复盘，不知道哪段值得改善 | [SMED换型报告](./examples/smed-changeover-report/README.md) | 动作计时、两张报告图、教学输入和离线报告 |
 | 三张订单同时催，先做哪张更合适 | [三单排产对比](./examples/production-priority-three-orders/README.md) | EDD/SPT对照、甘特图、复算代码和完整讲解 |
 | 注塑一班80件不良，明早会议先查哪两类 | [柏拉图质量分析实跑](./examples/injection-defect-pareto/README.md) | 原始六类数量、真实输出图、计算结果CSV和准确技能入口 |
