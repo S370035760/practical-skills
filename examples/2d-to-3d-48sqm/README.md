@@ -28,6 +28,8 @@
 
 先准备：平面图、场地长宽、入口和窗的位置、不可移动设施，以及你最想表达的空间用途。然后 [申请一次免费效果预览](https://www.angetlean.com/layout/)；如果希望自己操作，可从 [Coze 商品页](https://www.coze.cn/skills?skill_share_pid=7640904637083664434)查看当前说明与价格。先按实际需求选择入口，不需要两边都买。
 
+想用自己的定稿练习核对门窗和固定设施，可选 [SkillPay 中文版（¥29.90 买断）](https://skillpay.alipay.com/shelf/product?productId=P0806000215847859&merchantId=2088702833354762) 或 [Capafy 英文版](https://capafy.ai/agent/floorplan-to-3d-visual-brief/6839762221/open)。两者是提示词与核对清单，需要另用支持参考图的模型，不直接交付成品图；上面的历史示意不是这两款商品的实跑结果。
+
 **适用边界：** 这是一次自有图纸的概念演示，不是客户案例、施工图、现场测量或工程验收。关键尺寸、门位、隔断与现场条件仍需人工核对。
 
 ## 同案例短片
