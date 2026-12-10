@@ -4,6 +4,8 @@
 
 这份演示用 **SMED Visual Changeover Report Kit** 本机生成。你可以先看实际输出，再判断是否适合自己的换型复盘。全部业务数据是示例；30分钟是改善提案，不是客户已实现的结果。
 
+**先看报告，再选工具：** [下载这份模拟换型的离线 HTML 报告](./report.html)；需要用自己的记录生成报告，再看 [Capafy 换型工具（US$19 下载）](https://capafy.ai/agent/smed-visual-changeover-report-kit/9311408133/open)。需 Python、Pillow 和中文字体；30 分钟是目标，未实测。
+
 ## 事件先行V4：复盘会上，两张表为什么对不上
 
 [观看或下载事件先行V4讲解MP4](./smed-event-first-v4.mp4) · [同步字幕SRT](./smed-event-first-v4.srt) · [视频文件校验](./video-v4-checksums.txt)
