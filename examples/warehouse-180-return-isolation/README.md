@@ -63,6 +63,7 @@ D区在西南角，C区在东北角，可以让退货和待发货在位置上分
 - 自己使用：[工厂智能布局设计助手](https://www.coze.cn/skills?skill_share_pid=7597450318019903551)。
 - 申请一次免费单图预览或咨询人工服务：[闲鱼服务入口](https://www.goofish.com/item?id=1080049343062)。
 - 已有平面图、需要空间概念表达：[2D平面转3D效果图](https://www.coze.cn/skills?skill_share_pid=7640904637083664434)，这是另一款独立商品，不是本例二维图的自动后续步骤。
+- 已有定稿、想自己准备汇报图：[SkillPay 布局汇报图（¥29.90 买断）](https://skillpay.alipay.com/shelf/product?productId=P0806000215847859&merchantId=2088702833354762)。输出空间对照、提示词与核对清单，不直接生成图片，也不替代本例用的布局助手。
 - [官网布局与案例入口](https://www.angetlean.com/layout/)。
 
 一次免费预览不包含完整布局服务或施工图；购买价格、订阅权益及人工服务范围按对应平台说明确认。请勿把私人图纸发到公开Issue或评论。
