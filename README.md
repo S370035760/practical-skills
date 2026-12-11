@@ -26,6 +26,8 @@ LeanEdge把AI接进具体工作：先给真实输入和可核对结果，再谈�
 - [鲜切出成率与损耗核算｜¥29.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000216800610&merchantId=2088702833354762)：把成品、可回收料、废弃和在制分开核算，输出损耗报告与物料流向图；需支持 Python 的客户端。
 - [错版包材返工核对官｜¥39.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000215899220&merchantId=2088702833354762)：算清截点前可用包材和缺口，输出可打印交接单；需 Python 3.9+，不代替放行审批。
 
+- [配送短装对账官｜¥39.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000215881098&merchantId=2088702833354762)：核对一条配送明细的首签、补发和结案，区分最终缺口、净扣减与暂扣；需支持 Python 3.9+ 的客户端。
+
 ## 已上架的英文技能｜Capafy
 
 用已有图纸准备空间汇报、核对配送结算、复核加工报价，或判断季节性图书值不值得做。以下是独立下载商品，不含人工代做。
