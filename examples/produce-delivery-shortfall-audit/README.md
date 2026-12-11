@@ -20,6 +20,8 @@
 
 [Produce Delivery Shortfall Audit｜Capafy](https://capafy.ai/agent/produce-delivery-shortfall-audit/8095365513/open) · US$19 Download（购买前以商品页为准）。需要支持 Python 的 Agent 客户端；请先用脱敏资料试一条，勿在公开评论区贴真实订单。
 
+国内购买：[配送短装对账官｜SkillPay ¥39.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000215881098&merchantId=2088702833354762)。中英文入口是不同平台商品；价格及权益以各自商品页为准。
+
 **English summary:** Audit one delivery line. If 47 boxes arrived and a signed replacement adds 3, a ¥940 statement still does not explain the ¥60 gap against 50 billable boxes at ¥20. The downloadable tool produces an offline HTML audit; the scenario above is a fictional illustration.
 
 [返回 LeanEdge 技能目录](../../README.md)
