@@ -22,6 +22,8 @@
 
 国内购买：[配送短装对账官｜SkillPay ¥39.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000215881098&merchantId=2088702833354762)。中英文入口是不同平台商品；价格及权益以各自商品页为准。
 
+付款前先确认：买断的是自助技能包，不含人工代对账。要生成报告，需要能运行 Python 3.9+ 的 Agent 客户端；手机能完成付款，不代表能在手机上直接运行。先用上面的模拟单判断是否符合你的工作，再决定要不要买。
+
 **English summary:** Audit one delivery line. If 47 boxes arrived and a signed replacement adds 3, a ¥940 statement still does not explain the ¥60 gap against 50 billable boxes at ¥20. The downloadable tool produces an offline HTML audit; the scenario above is a fictional illustration.
 
 [返回 LeanEdge 技能目录](../../README.md)
