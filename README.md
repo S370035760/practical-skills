@@ -20,13 +20,13 @@ LeanEdge把AI接进具体工作：先给真实输入和可核对结果，再谈�
 
 ## 国内自助购买｜SkillPay
 
-- [2D 平面图转 3D 汇报图｜¥29.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000215847859&merchantId=2088702833354762)：从已有图纸输出空间对照、参考图提示词和核对清单，不直接生成图片。
-- [水果加工报价校验官｜¥39.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000216808082&merchantId=2088702833354762)：复核做一批货的保本价和报价精度；下载 ZIP，需 Python 3.9+。
+以下是独立工作工具。目录按购买后要解决的任务命名；括号标明对应商品页原名，方便核对。买断价以商品页为准。
 
-- [鲜切出成率与损耗核算｜¥29.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000216800610&merchantId=2088702833354762)：把成品、可回收料、废弃和在制分开核算，输出损耗报告与物料流向图；需支持 Python 的客户端。
-- [错版包材返工核对官｜¥39.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000215899220&merchantId=2088702833354762)：算清截点前可用包材和缺口，输出可打印交接单；需 Python 3.9+，不代替放行审批。
-
-- [配送短装对账官｜¥39.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000215881098&merchantId=2088702833354762)：核对一条配送明细的首签、补发和结案，区分最终缺口、净扣减与暂扣；需支持 Python 3.9+ 的客户端。
+- [平面图转 3D 汇报套件｜¥29.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000215847859&merchantId=2088702833354762)（商品页：2D 平面图转 3D 汇报图）：把现有平面图整理成参考图提示词和验收清单。需要自备能处理参考图的模型；不含成品或施工图。
+- [鲜果加工报价底线｜¥39.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000216808082&merchantId=2088702833354762)（商品页：水果加工报价校验官）：报给客户前，按实际可验收与可计费重量核算保本价。需 Python 3.9+。
+- [鲜切批次损耗对账｜¥29.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000216800610&merchantId=2088702833354762)（商品页：鲜切出成率与损耗核算）：把成品、可回收料、废弃和在制分开，找出哪一笔重量对不上。输出损耗报告和物料流向图，需支持 Python 的客户端。
+- [包材返工到线核算｜¥39.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000215899220&merchantId=2088702833354762)（商品页：错版包材返工核对官）：排产前核对截止时间内真正可用的包材和缺口，生成交接单。需 Python 3.9+，不代替放行审批。
+- [配送签收与扣款对账｜¥39.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000215881098&merchantId=2088702833354762)（商品页：配送短装对账官）：首签、补发与月结逐项核对，区分数量差、净扣减与暂扣。需能运行 Python 3.9+ 的 Agent 客户端。
 
 ## 已上架的英文技能｜Capafy
 
