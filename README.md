@@ -41,6 +41,13 @@ LeanEdge把AI接进具体工作：先给真实输入和可核对结果，再谈�
 
 购买前请以商品页的实际价格和运行要求为准。
 
+### 圣诞季现成工具｜Capafy
+
+- [Christmas Activity Book Studio｜US$15](https://capafy.ai/agent/christmas-activity-book-studio/4662509773/open)：选择年龄段、主题和纸张规格，生成六页可打印活动册，附答案页。
+- [Christmas Gift Budget Planner｜US$15](https://capafy.ai/agent/christmas-gift-budget-planner/7450428290/open)：把送礼清单整理为可打印购物表和 CSV，检查漏填价格和预算超支。
+
+两款均为独立下载技能，不与 Holiday Book Launch Check 合并出售。
+
 ## 先选你要解决的问题
 
 ### 需要梳理工厂或仓库的区域与动线
