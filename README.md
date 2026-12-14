@@ -22,7 +22,7 @@ LeanEdge把AI接进具体工作：先给真实输入和可核对结果，再谈�
 
 以下是独立工作工具。目录按购买后要解决的任务命名；括号标明对应商品页原名，方便核对。买断价以商品页为准。
 
-- [平面图转 3D 汇报套件｜¥29.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000215847859&merchantId=2088702833354762)（商品页：2D 平面图转 3D 汇报图）：把现有平面图整理成参考图提示词和验收清单。需要自备能处理参考图的模型；不含成品或施工图。
+- [平面图转3D提示词与验收套件｜¥29.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000215847859&merchantId=2088702833354762)（商品页：2D 平面图转 3D 汇报图）：把现有平面图整理成参考图提示词和验收清单。需要自备能处理参考图的模型；不含成品或施工图。
 - [鲜果加工报价底线｜¥39.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000216808082&merchantId=2088702833354762)（商品页：水果加工报价校验官）：报给客户前，按实际可验收与可计费重量核算保本价。需 Python 3.9+。
 - [鲜切批次损耗对账｜¥29.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000216800610&merchantId=2088702833354762)（商品页：鲜切出成率与损耗核算）：把成品、可回收料、废弃和在制分开，找出哪一笔重量对不上。输出损耗报告和物料流向图，需支持 Python 的客户端。
 - [包材返工到线核算｜¥39.90 买断](https://skillpay.alipay.com/shelf/product?productId=P0806000215899220&merchantId=2088702833354762)（商品页：错版包材返工核对官）：排产前核对截止时间内真正可用的包材和缺口，生成交接单。需 Python 3.9+，不代替放行审批。
@@ -34,7 +34,7 @@ LeanEdge把AI接进具体工作：先给真实输入和可核对结果，再谈�
 
 | 要做的事 | 技能及购买入口 | 交付边界 |
 |---|---|---|
-| 已有仓库或工厂平面图，想做 3D 概念汇报 | [Floorplan to 3D Visual Brief](https://capafy.ai/agent/floorplan-to-3d-visual-brief/6839762221/open) | 下载提示词和核对清单；需要自备参考图模型，不是成品图或施工图 |
+| 已有仓库或工厂平面图，想做 3D 概念汇报 | [Floor Plan to 3D Prompt & Review Kit](https://capafy.ai/agent/floorplan-to-3d-visual-brief/6839762221/open)（商品页：Floorplan to 3D Visual Brief） | 下载提示词和核对清单；需要自备参考图模型，不是成品图或施工图 |
 | 门店少签、后来补发，仍没对上账 | [Produce Delivery Shortfall Audit](https://capafy.ai/agent/produce-delivery-shortfall-audit/8095365513/open) | 一条配送记录出离线 HTML 对账报告；需要支持 Python 的 Agent 客户端 |
 | 发水果加工报价前，确认这单能否覆盖成本 | [Fruit Processing Quote Check｜US$19](https://capafy.ai/pt/agent/fruit-processing-quote-check/9663694730/open) | 区分产出、验收和计费重量，离线复核保本与利润；需 Python 3.9+ |
 | 写季节性图书前，判断能否赶上销售窗口 | [Holiday Book Launch Check｜US$19](https://capafy.ai/pt/agent/holiday-book-launch-check/7659542563/open) | 检查需求依据、单本收益、保本销量与最迟计划提交日；不代写或代发布 |
