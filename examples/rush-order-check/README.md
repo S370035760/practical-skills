@@ -2,6 +2,8 @@
 
 Will squeezing in the shortest job make a committed order late? Compare two dispatch rules before changing the sequence. This free exercise is for a single line and 2–5 anonymous jobs, not a production promise.
 
+This tool compares two dispatch rules; it does not search for the schedule that gets the most jobs out on time.
+
 ## Run the no-login calculator
 
 [Download the standalone HTML](./rush-order-check.html) with GitHub's **Download raw file** button. Open the downloaded file in your browser. No account, model, API key or job data upload is needed. The sample is already filled in.
