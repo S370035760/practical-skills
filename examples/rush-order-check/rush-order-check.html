@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rush Order Check | Single-Line Scheduling</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef3f7;color:#132c3b;font:16px/1.55 system-ui,sans-serif}main{max-width:960px;margin:auto;padding:28px 18px 64px}header{padding:34px 24px;background:#143b4e;color:#fff;border-radius:18px;margin-bottom:18px}header small{color:#a7e4d5;font-weight:700;letter-spacing:.12em}h1{font-size:clamp(2rem,5vw,3.4rem);margin:.1em 0}.card{background:white;border:1px solid #dae3e9;padding:20px;border-radius:14px;margin:14px 0}label{font-weight:750;display:block}textarea{display:block;width:100%;margin:8px 0 12px;padding:12px;font:16px/1.4 monospace;border:1px solid #6b818e;border-radius:8px}button{background:#0b6655;color:white;border:0;padding:11px 18px;border-radius:8px;font:inherit;font-weight:700;cursor:pointer}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:14px}td,th{border-bottom:1px solid #d9e4eb;padding:6px;text-align:right}th:first-child,td:first-child{text-align:left}.summary{font-weight:750}.error{color:#9d2029}a{color:#075e50}@media(max-width:690px){.grid{grid-template-columns:1fr}}
+</style>
+<main>
+<header><small>FREE PRODUCTION PLANNING TOOL</small><h1>Rush Order Check</h1><p>Can you squeeze in a short job without missing a customer deadline?</p></header>
+<section class="card"><form id="form">
+<label for="jobs">Enter 2–5 jobs</label><p id="hint">One line per job: <code>ID, processing minutes, due minutes after shift start</code>. If a shift starts at 08:00, noon is 240.</p>
+<textarea id="jobs" aria-describedby="hint" rows="5" required spellcheck="false">A,240,240
+B,60,600
+C,120,600</textarea>
+<button>Compare schedules</button></form><p>One line, all jobs ready at shift start, no breaks, setups or preemption. This file runs locally, with no upload or account.</p></section>
+<section id="result" aria-live="polite"></section>
+<footer class="card">Need more than the trial? <a href="https://capafy.ai/agent/production-scheduling-pro/2804152601/open" rel="noreferrer">See Production Scheduling Pro on Capafy</a> (separate paid download).</footer>
+</main>
+<script>
+function compare(rows){
+if(!Array.isArray(rows)||rows.length<2||rows.length>5)throw Error("Enter 2–5 job rows.");
+const seen = new Set();
+const jobs=rows.map((j,i)=>{const name=String(j[0]??"").trim(), duration=Number(j[1]), due=Number(j[2]); if(!name||name.length>24||seen.has(name)||!String(j[1]??"").trim()||!String(j[2]??"").trim()||!Number.isSafeInteger(duration)||duration<1||duration>1440||!Number.isSafeInteger(due)||due<0||due>2880)throw Error("Use unique job IDs, 1–1440 processing minutes and 0–2880 due minutes.");seen.add(name);return{name,duration,due,i};});
+function calc(key){
+let t=0;
+const items=[...jobs].sort((a,b)=>a[key]-b[key]||a.i-b.i).map(j=>{const start=t; t+=j.duration; return {...j,start,finish:t,late:Math.max(0,t-j.due),slack:j.due-t};});
+return {items,onTime:items.filter(j=>j.late===0).length,end:t,mean:items.reduce((s,j)=>s+j.finish,0)/items.length};
+}
+return {edd:calc("due"),spt:calc("duration")};
+}
+const make=(tag,value)=>{const x=document.createElement(tag);if(value!==undefined)x.textContent=String(value);return x;};
+const result=document.getElementById("result");
+const fmt=n=>Number(n.toFixed(1));
+function table(title,run){
+ const card=make("div");card.className="card";card.append(make("h2",title),make("p",run.onTime+"/"+run.items.length+" on time · mean flow "+fmt(run.mean)+" min · all finish at +"+run.end+" min"));
+ const wrap=make("div"),tab=make("table"),th=make("tr"),head=make("thead"),body=make("tbody");wrap.className="scroll";
+ for(const n of ["Job","Start","Finish","Late","Slack"]){const h=make("th",n);h.scope="col";th.append(h);}
+ head.append(th);tab.append(head);
+ run.items.forEach(j=>{const tr=make("tr");[j.name,j.start,j.finish,j.late,j.slack].forEach(v=>tr.append(make("td",v)));body.append(tr);});
+ tab.append(body);wrap.append(tab);card.append(wrap);return card;
+}
+function render(){
+ result.replaceChildren();
+ try{
+ const lines=document.getElementById("jobs").value.trim().split(/\r?\n/).filter(l=>l.trim()).map(l=>l.split(",").map(v=>v.trim()));
+ if(lines.some(l=>l.length!==3))throw Error("Enter exactly three comma-separated fields per line.");
+ const {edd,spt}=compare(lines);const text=make("p",edd.onTime===spt.onTime?"Both schedules have the same on-time count. Check which jobs are late and whether any have zero slack.":(edd.onTime>spt.onTime?"Due-date-first":"Shortest-job-first")+" meets more deadlines on these inputs. Compare that with average completion time.");text.className="card summary";
+ if([...edd.items,...spt.items].some(j=>j.slack===0))text.append(document.createTextNode(" Zero slack means no buffer."));
+ const grid=make("div");grid.className="grid";grid.append(table("Due date first",edd),table("Shortest job first",spt));result.append(text,grid);
+ }catch(e){const p=make("p",e.message);p.className="card error";result.append(p);}
+}
+document.getElementById("form").addEventListener("submit",e=>{e.preventDefault();render();});render();
+</script>
+</html>
