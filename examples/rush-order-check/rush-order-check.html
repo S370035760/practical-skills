@@ -7,7 +7,7 @@
 <main>
 <header><small>FREE PRODUCTION PLANNING TOOL</small><h1>Rush Order Check</h1><p>Can you squeeze in a short job without missing a customer deadline?</p></header>
 <section class="card"><form id="form">
-<label for="jobs">Enter 2–5 jobs</label><p id="hint">One line per job: <code>ID, processing minutes, due minutes after shift start</code>. If a shift starts at 08:00, noon is 240.</p>
+<label for="jobs">Enter 2–5 jobs</label><p id="hint">One line per job: <code>ID, processing minutes, due minutes after shift start</code>. If a shift starts at 08:00, noon is 240. Use commas (including ，), or paste three spreadsheet columns. Do not use thousands separators.</p>
 <textarea id="jobs" aria-describedby="hint" rows="5" required spellcheck="false">A,240,240
 B,60,600
 C,120,600</textarea>
@@ -41,8 +41,12 @@ function table(title,run){
 function render(){
  result.replaceChildren();
  try{
- const lines=document.getElementById("jobs").value.trim().split(/\r?\n/).filter(l=>l.trim()).map(l=>l.split(",").map(v=>v.trim()));
- if(lines.some(l=>l.length!==3))throw Error("Enter exactly three comma-separated fields per line.");
+ const lines=document.getElementById("jobs").value.split(/\r?\n/).filter(l=>l.trim()).map(l=>{
+   const hasTabs=l.includes("\t");
+   if(hasTabs&&/[,，]/.test(l))throw Error("Use commas or spreadsheet tabs, not both on the same line. Type minutes without thousands separators.");
+   return l.split(hasTabs?"\t":/[,，]/).map(v=>v.trim());
+ });
+ if(lines.some(l=>l.length!==3))throw Error("Enter exactly three fields per line, separated by commas or spreadsheet tabs.");
  const {edd,spt}=compare(lines);const text=make("p",edd.onTime===spt.onTime?"Both schedules have the same on-time count. Check which jobs are late and whether any have zero slack.":(edd.onTime>spt.onTime?"Due-date-first":"Shortest-job-first")+" meets more deadlines on these inputs. Compare that with average completion time.");text.className="card summary";
  if([...edd.items,...spt.items].some(j=>j.slack===0))text.append(document.createTextNode(" Zero slack means no buffer."));
  const grid=make("div");grid.className="grid";grid.append(table("Due date first",edd),table("Shortest job first",spt));result.append(text,grid);
